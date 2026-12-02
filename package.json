@@ -1,0 +1,8 @@
+{
+  "name": "renewable-energy-forecasting-system",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "streamlit run app/streamlit_app.py"
+  },
+  "dependencies": {}
+}

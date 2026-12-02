@@ -1,0 +1,11 @@
+streamlit
+pydeck
+pandas
+numpy
+plotly
+xgboost
+scikit-learn
+pyarrow
+matplotlib
+joblib
+requests
